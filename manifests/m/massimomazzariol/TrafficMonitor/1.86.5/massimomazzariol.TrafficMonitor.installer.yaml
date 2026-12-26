@@ -1,7 +1,7 @@
 # yaml-language-server: $schema=https://aka.ms/winget-manifest.installer.1.12.0.schema.json
 
 PackageIdentifier: massimomazzariol.TrafficMonitor
-PackageVersion: 1.86.4
+PackageVersion: 1.86.5
 InstallerType: wix
 Scope: machine
 InstallModes:
@@ -9,20 +9,20 @@ InstallModes:
 - silent
 - silentWithProgress
 UpgradeBehavior: install
-ReleaseDate: 2026-12-19
+ReleaseDate: 2026-12-26
 Dependencies:
   PackageDependencies:
   - PackageIdentifier: Microsoft.VCRedist.2015+.x64
   - PackageIdentifier: namazso.PawnIO
-ProductCode: '{D1370C72-1CD7-4010-8963-E62925374799}'
+ProductCode: '{B92B6063-B808-4763-866B-9660EE21A20F}'
 AppsAndFeaturesEntries:
 - DisplayName: TrafficMonitor
   Publisher: massimomazzariol
-  ProductCode: '{D1370C72-1CD7-4010-8963-E62925374799}'
+  ProductCode: '{B92B6063-B808-4763-866B-9660EE21A20F}'
   UpgradeCode: '{C7B90491-9F85-45B3-8440-50645095283B}'
 Installers:
 - Architecture: x64
-  InstallerUrl: https://github.com/massimomazzariol/TrafficMonitor/releases/download/V1.86.4/TrafficMonitor_V1.86.4_x64.msi
-  InstallerSha256: 940E7BE850CAAEF3EEF6FAB5AABA4BC1E1BF53D6F4CB16AA6CC37218FBAC83F4
+  InstallerUrl: https://github.com/massimomazzariol/TrafficMonitor/releases/download/V1.86.5/TrafficMonitor_V1.86.5_x64.msi
+  InstallerSha256: 26368F345FE2ACA0A54ED183F0C22C6BAF10B58F33360761A47D76C6C7DC613D
 ManifestType: installer
 ManifestVersion: 1.12.0
